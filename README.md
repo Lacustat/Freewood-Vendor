@@ -1,0 +1,67 @@
+# Freewood-Vendor
+
+**Deutsch & English · German & English.** Autor · Author: Lacustat. Version 0.1.0 · Interface 16001 (World of Warcraft: Forever).
+
+## Inhalt · Contents
+- [Deutsch](#deutsch)
+- [English](#english)
+
+## Deutsch
+
+### Was ist das?
+Listen „Nie verkaufen“ und „Immer verkaufen“ für Händler. Ein Knopf am Händlerfenster verkauft alles Markierte plus alle grauen Items. Die Nie-Liste gewinnt immer; Quest-Items werden nie verkauft.
+
+### Funktionen
+- Reiter „Vendor“: Item per Shift-Klick ins Feld setzen, per Item-ID eintippen oder auf den Slot ziehen, dann die Liste wählen.
+- Beim Händler: „Markierte Items verkaufen“ verkauft graue Items plus deine Immer-Liste, ein Item je kurzem Takt; der Händler hält die letzten 12 im Rückkauf.
+- Geschützt sind Items auf der Nie-Liste, Quest-Items und Items, die eine angenommene Quest noch braucht; Items ohne Verkaufspreis werden nie angefasst.
+- Einstellungen: graue Items mitverkaufen, automatisch verkaufen beim Öffnen eines Händlers, Zusammenfassung im Chat. Die Listen lassen sich exportieren und importieren.
+
+### Abhängigkeiten
+- Benötigt: `Freewood-Core`
+- Optional: –
+
+### Befehle
+- `/fwsell`: Reiter öffnen
+- `/fwsell test`: Selbsttest (verkauft nichts)
+
+### Installation
+Den Ordner `Freewood-Vendor` nach `World of Warcraft\_forever_\Interface\AddOns\` kopieren. Neue Dateien lädt das Spiel erst nach einem kompletten Neustart; ein `/reload` genügt nur, wenn sich bestehende Dateien geändert haben. Fehler sichtbar machen: `/console scriptErrors 1`, danach `/reload`.
+
+### Hinweise
+
+- Aus der OctoWoW-Version übernommen (nur Code). Im Spiel noch nicht geprüft: Verkaufen über `C_Container.UseContainerItem`, Erkennen der Quest-Ziele über `C_QuestLog`.
+
+### Lizenz
+GPL-3.0, siehe `LICENSE`.
+
+---
+
+## English
+
+### What is it?
+“Never sell” and “Always sell” lists for vendors. One button at the vendor window sells everything marked plus all gray items. The never-list always wins; quest items are never sold.
+
+### Features
+- “Vendor” tab: shift-click an item into the field, type its item ID or drag it onto the slot, then choose the list.
+- At a vendor: “Sell marked items” sells gray items plus your always-list, one item per short tick; the vendor keeps the last 12 in buyback.
+- Protected: items on the never-list, quest items and items an accepted quest still needs; items without a sell price are never touched.
+- Settings: also sell gray items, auto-sell when a vendor opens, summary in chat. The lists can be exported and imported.
+
+### Dependencies
+- Required: `Freewood-Core`
+- Optional: –
+
+### Commands
+- `/fwsell`: Reiter öffnen
+- `/fwsell test`: Selbsttest (verkauft nichts)
+
+### Installation
+Copy the folder `Freewood-Vendor` to `World of Warcraft\_forever_\Interface\AddOns\`. New files only load after a full game restart; a `/reload` is enough only when existing files changed. To see errors: `/console scriptErrors 1`, then `/reload`.
+
+### Notes
+
+- Taken over from the OctoWoW version (code only). Not yet verified in game: selling via `C_Container.UseContainerItem`, detecting quest objectives via `C_QuestLog`.
+
+### License
+GPL-3.0, see `LICENSE`.

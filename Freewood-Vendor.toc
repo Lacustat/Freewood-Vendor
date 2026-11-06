@@ -3,9 +3,10 @@
 ## Notes: Never-sell and always-sell lists for vendors, plus one button that sells everything marked and all gray items.
 ## Notes-deDE: Listen "Nie verkaufen" und "Immer verkaufen" für Händler, dazu ein Knopf, der alles Markierte und alle grauen Items verkauft.
 ## Author: Lacustat
-## Version: 0.1.0
+## Version: 0.1.1
 ## Dependencies: Freewood-Core
 
 Locales.lua
 Vendor.lua
 VendorUI.lua
+Bindings.lua

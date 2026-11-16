@@ -115,6 +115,8 @@ Vendor.SlotInfo = SlotInfo
 local function BagCount()
     return tonumber(_G.NUM_BAG_SLOTS) or 4
 end
+-- Taschen fuer die Item-Suche: mit Reagenzientasche (Tasche 5, Forever_Failure F-31)
+local function ScanBagCount() return math.max(BagCount(), tonumber(_G.NUM_TOTAL_EQUIPPED_BAG_SLOTS) or 5) end
 
 local function UseSlot(bag, slot)
     local fn = (C_Container and C_Container.UseContainerItem) or UseContainerItem
@@ -342,7 +344,7 @@ end
 function Vendor:Collect()
     self:RefreshProtected()
     local list, total = {}, 0
-    for bag = 0, BagCount() do
+    for bag = 0, ScanBagCount() do
         for slot = 1, NumSlots(bag) do
             local id, count, _, q = SlotInfo(bag, slot)
             if id then
@@ -366,7 +368,7 @@ end
 -- Taschen-Inhalt ohne Doppelte: { { id, count } } (fuer die Anzeige "In deinen Taschen")
 function Vendor:BagItems()
     local seen, out = {}, {}
-    for bag = 0, BagCount() do
+    for bag = 0, ScanBagCount() do
         for slot = 1, NumSlots(bag) do
             local id, count = SlotInfo(bag, slot)
             if id then
@@ -619,7 +621,7 @@ function Vendor:RunTest()
     self:RefreshProtected()
     local gray, white, black, prot, noq, noprice, keep = 0, 0, 0, 0, 0, 0, 0
     local total = 0
-    for bag = 0, BagCount() do
+    for bag = 0, ScanBagCount() do
         for slot = 1, NumSlots(bag) do
             local id, count, _, q = SlotInfo(bag, slot)
             if id then

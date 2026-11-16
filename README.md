@@ -1,6 +1,6 @@
 # Freewood-Vendor
 
-**Deutsch & English · German & English.** Autor · Author: Lacustat. Version 0.1.1 · Interface 16001 (World of Warcraft: Forever).
+**Deutsch & English · German & English.** Autor · Author: Lacustat. Version 0.1.2 · Interface 16001 (World of Warcraft: Forever).
 
 ## Inhalt · Contents
 - [Deutsch](#deutsch)

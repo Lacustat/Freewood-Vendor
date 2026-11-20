@@ -393,6 +393,7 @@ UI:RegisterTab("vendor", {
 
 if UI.RegisterSettingsSection then
     UI:RegisterSettingsSection("vendor", {
+        module = "vendor",       -- Einstellungen im Modul (Core 0.54.0)
         category = "modules",
         order = 115,
         height = 190,

@@ -1,6 +1,6 @@
 # Freewood-Vendor
 
-**Deutsch & English · German & English.** Autor · Author: Lacustat. Version 0.1.3 · Interface 16001 (World of Warcraft: Forever).
+**Deutsch & English · German & English.** Autor · Author: Lacustat. Version 0.1.4 · Interface 16001 (World of Warcraft: Forever).
 
 ## Inhalt · Contents
 - [Deutsch](#deutsch)
@@ -14,6 +14,7 @@
 Listen „Nie verkaufen“ und „Immer verkaufen“ für Händler. Ein Knopf am Händlerfenster verkauft alles Markierte plus alle grauen Items. Die Nie-Liste gewinnt immer; Quest-Items werden nie verkauft.
 
 ### Funktionen
+- Ab 0.1.4: Die Einstellungen stehen im Reiter Händler hinter dem Knopf „Einstellungen“ oben rechts (braucht Core 0.55.0, sonst wie bisher im Reiter Einstellungen). Im Spiel ungeprüft.
 - Reiter „Vendor“: Item per Shift-Klick ins Feld setzen, per Item-ID eintippen oder auf den Slot ziehen, dann die Liste wählen.
 - Beim Händler: „Markierte Items verkaufen“ verkauft graue Items plus deine Immer-Liste, ein Item je kurzem Takt; der Händler hält die letzten 12 im Rückkauf.
 - Geschützt sind Items auf der Nie-Liste, Quest-Items und Items, die eine angenommene Quest noch braucht; Items ohne Verkaufspreis werden nie angefasst.
@@ -45,6 +46,7 @@ GPL-3.0, siehe `LICENSE`.
 “Never sell” and “Always sell” lists for vendors. One button at the vendor window sells everything marked plus all gray items. The never-list always wins; quest items are never sold.
 
 ### Features
+- Since 0.1.4: the settings are in the Vendor tab behind the "Settings" button at the top right (needs Core 0.55.0, otherwise in the Settings tab as before). Not verified in game.
 - “Vendor” tab: shift-click an item into the field, type its item ID or drag it onto the slot, then choose the list.
 - At a vendor: “Sell marked items” sells gray items plus your always-list, one item per short tick; the vendor keeps the last 12 in buyback.
 - Protected: items on the never-list, quest items and items an accepted quest still needs; items without a sell price are never touched.

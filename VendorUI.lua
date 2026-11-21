@@ -211,23 +211,20 @@ local function Build(content)
         end
     end
 
-    local hint = UI.CreateLabel(right, L.VENDOR_ADD_HINT, { size = 11, color = "textDim", justifyV = "TOP" })
-    hint:SetPoint("TOPLEFT", right, "TOPLEFT", 0, -160)
-    hint:SetPoint("TOPRIGHT", right, "TOPRIGHT", 0, -160)
-    hint:SetHeight(42)
-    hint:SetWordWrap(true)
-    status:SetPoint("TOPLEFT", right, "TOPLEFT", 0, -206)
-    status:SetPoint("TOPRIGHT", right, "TOPRIGHT", 0, -206)
+    -- Erklaerung als goldenes "i" hinter der Ueberschrift (0.2.0)
+    if UI.CreateInfoIcon then UI.CreateInfoIcon(right, L.VENDOR_ADD_HEADER, L.VENDOR_ADD_HINT):SetPoint("LEFT", addTitle, "RIGHT", 6, 0) end
+    status:SetPoint("TOPLEFT", right, "TOPLEFT", 0, -162)
+    status:SetPoint("TOPRIGHT", right, "TOPRIGHT", 0, -162)
     status:SetWordWrap(false)
 
     -- In deinen Taschen
     local bagTitle = UI.CreateLabel(right, L.VENDOR_BAGS_HEADER, { font = "heading", size = 14, color = "goldLight" })
-    bagTitle:SetPoint("TOPLEFT", right, "TOPLEFT", 0, -230)
+    bagTitle:SetPoint("TOPLEFT", right, "TOPLEFT", 0, -188)
     local bagDivider = UI.CreateDivider(right)
-    bagDivider:SetPoint("TOPLEFT", right, "TOPLEFT", 0, -254)
-    bagDivider:SetPoint("TOPRIGHT", right, "TOPRIGHT", 0, -254)
+    bagDivider:SetPoint("TOPLEFT", right, "TOPLEFT", 0, -212)
+    bagDivider:SetPoint("TOPRIGHT", right, "TOPRIGHT", 0, -212)
     local bagScroll = UI.CreateScrollFrame(right)
-    bagScroll:SetPoint("TOPLEFT", right, "TOPLEFT", 0, -262)
+    bagScroll:SetPoint("TOPLEFT", right, "TOPLEFT", 0, -220)
     bagScroll:SetPoint("BOTTOMRIGHT", right, "BOTTOMRIGHT", 0, 164)
     local bagEmpty = UI.CreateLabel(bagScroll.child, L.VENDOR_BAGS_EMPTY, { size = 12, color = "textDim" })
     bagEmpty:SetPoint("TOPLEFT", bagScroll.child, "TOPLEFT", 4, -6)
@@ -416,8 +413,7 @@ if UI.RegisterSettingsSection then
                 stack:Add(cb, { fit = true, gap = 4 })
                 boxes[#boxes + 1] = cb
             end
-            local note = UI.CreateLabel(f, L.VENDOR_SET_NOTE, { size = 11, color = "textDim", justifyV = "TOP" })
-            stack:Add(note, { fit = true, gap = 10 })
+            if f.AddInfo then f:AddInfo(L.VENDOR_SET_NOTE) end
             function f.Refresh()
                 for _, cb in ipairs(boxes) do
                     cb:Refresh()

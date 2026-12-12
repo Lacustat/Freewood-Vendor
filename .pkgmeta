@@ -1,0 +1,4 @@
+package-as: Freewood-Vendor
+
+ignore:
+  - tests
